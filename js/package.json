@@ -1,0 +1,22 @@
+{
+  "name": "turkiye-data",
+  "version": "0.2.0",
+  "description": "Türkiye'nin idari ve finansal referans verileri: 81 il, 973 ilçe, 32.000+ mahalle, posta kodları ve TCMB banka/EFT kodları — çevrimdışı, sıfır bağımlılık.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.mjs", "index.d.ts", "data/"],
+  "scripts": { "test": "node test.js && node --input-type=module -e \"import('./index.mjs').then(m => { if (m.province('istanbul').id !== 34) throw new Error('ESM import bozuk'); console.log('✓ ESM import çalışıyor'); })\"" },
+  "keywords": ["turkey", "turkiye", "il", "ilce", "mahalle", "posta-kodu", "eft", "banka", "iban", "dataset", "typescript"],
+  "repository": { "type": "git", "url": "git+https://github.com/mumeyyizbuyuk/turkiye-data.git", "directory": "js" },
+  "homepage": "https://github.com/mumeyyizbuyuk/turkiye-data#readme",
+  "bugs": { "url": "https://github.com/mumeyyizbuyuk/turkiye-data/issues" },
+  "license": "MIT",
+  "engines": { "node": ">=14" }
+}

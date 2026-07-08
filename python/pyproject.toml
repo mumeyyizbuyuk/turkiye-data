@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "turkiye-data"
+version = "0.2.0"
+description = "Türkiye'nin idari ve finansal referans verileri: 81 il, 973 ilçe, 32.000+ mahalle, posta kodları ve TCMB banka/EFT kodları — tek pakette, çevrimdışı."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Kaan Apak Altıntop" }]
+keywords = ["turkey", "turkiye", "il", "ilce", "mahalle", "posta-kodu", "eft", "banka", "iban", "dataset"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Turkish",
+  "Programming Language :: Python :: 3",
+  "Topic :: Database",
+]
+
+[project.urls]
+Homepage = "https://github.com/mumeyyizbuyuk/turkiye-data"
+Issues = "https://github.com/mumeyyizbuyuk/turkiye-data/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/turkiye_data"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
